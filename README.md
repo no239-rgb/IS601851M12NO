@@ -29,6 +29,10 @@ Start the PostgreSQL container (`User: postgres` / `Password: postgres` / `Datab
 docker compose up -d db  # Run PostgreSQL container in detached mode
 docker compose ps        # List all running containers in current project
 ```
+Run integration test that verifies that the saved record belongs to the signed-in user.
+```bash
+pytest tests/integration/test_ownership.py
+```
 
 Run the PostgreSQL integration and end-to-end tests:
 ```bash
